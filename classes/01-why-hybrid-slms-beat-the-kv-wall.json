@@ -1,0 +1,31 @@
+{
+  "slug": "why-hybrid-slms-beat-the-kv-wall",
+  "title": "Why Hybrid ShortConv + GQA Fit 2B Models in 1.5 GB",
+  "author": "@kvnloo",
+  "authorUrl": "https://github.com/kvnloo/neural-atlas",
+  "durationMin": 3,
+  "level": "approachable",
+  "steps": [
+    {
+      "title": "1. The KV Cache Tax",
+      "body": "Standard attention caches every past key and value vector at every layer, so memory grows linearly with prompt length.",
+      "atlasHash": "#concept/gqa-2023"
+    },
+    {
+      "title": "2. Swap 13 of 24 Layers to Constant-Memory ShortConv",
+      "body": "ShortConv (k=7) keeps only a tiny fixed rolling buffer. Voltron-1.3 leaves just 6 full-attention layers to hold global context.",
+      "atlasHash": "#voltron/layer/3"
+    },
+    {
+      "title": "3. See the Energy & Cost Payoff on the Kardashev Curve",
+      "body": "Cutting KV bandwidth lets a 1.5 GB model run at 317 tok/s on a laptop (~110 J/1k tok) or 216k tok/s batched (~3.7 J/1k tok).",
+      "atlasHash": "#pareto/joule"
+    }
+  ],
+  "check": {
+    "question": "In Voltron-1.3-mini (24 layers), how many layers actually grow a global full-context KV cache?",
+    "options": ["All 24 layers", "6 full-attention layers", "13 ShortConv layers"],
+    "answerIndex": 1,
+    "explanation": "13 layers use constant-memory ShortConv (k=7) and 5 use bounded sliding-window attention (w=256), leaving only 6 full-attention layers."
+  }
+}

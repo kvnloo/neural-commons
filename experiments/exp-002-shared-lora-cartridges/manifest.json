@@ -1,0 +1,22 @@
+{
+  "experiment": "exp-002-shared-lora-cartridges",
+  "title": "Shared-Backbone Community LoRA Cartridges",
+  "status": "open",
+  "atlasHash": "#exp/stoa-lora",
+  "entries": [
+    {
+      "slug": "voltron-shared-lora-base",
+      "creator": "@kvnloo",
+      "baseModelId": "voltron",
+      "adapterSizeMb": 32,
+      "rank": 16,
+      "trick": "Unmerged FP16 sidecar retains 100.0% delta precision on Q4 base",
+      "metric": "0.0% Q4 erasure vs 99.9998% when merged into Q4",
+      "provenance": "measured",
+      "links": [
+        { "label": "GitHub", "url": "https://github.com/kvnloo/lfm3-mlx" },
+        { "label": "Atlas 3D", "url": "https://tensor-atlas.vercel.app/#exp/stoa-lora" }
+      ]
+    }
+  ]
+}

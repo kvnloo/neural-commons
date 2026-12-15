@@ -1,0 +1,11 @@
+{
+  "name": "neural-commons",
+  "version": "0.1.0",
+  "description": "Collective SLM cultivation, group experiments, and open micro-classes showcased in Neural Atlas",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/validate.mjs"
+  },
+  "license": "MIT"
+}

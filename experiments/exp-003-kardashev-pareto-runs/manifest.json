@@ -1,0 +1,25 @@
+{
+  "experiment": "exp-003-kardashev-pareto-runs",
+  "title": "Kardashev Intelligence Efficiency Frontier (GPQA · LiveCodeBench · IPW)",
+  "status": "open",
+  "atlasHash": "#pareto/joule",
+  "benchmarks": ["gpqa_diamond", "livecodebench", "aa_index_v5"],
+  "entries": [
+    {
+      "slug": "fish-realtime1-mini-pratikg",
+      "creator": "@pratikg",
+      "modelId": "realtime1-mini",
+      "benchmark": "aa_s2s_v21",
+      "score": 84.9,
+      "hardware": "Apple M5 Pro 64GB Mac mini (4-bit MLX)",
+      "tokPerSec": 105.3,
+      "joulesPer1kTok": 427,
+      "provenance": "independent",
+      "links": [
+        { "label": "HF Model", "url": "https://huggingface.co/pratikgx/realtime1-mini-thinker-mlx-4bit" },
+        { "label": "GitHub", "url": "https://github.com/pratikgx/local-ai-field-notes/blob/main/notes/2026-12-14-fish-audio-realtime1-mini.md" },
+        { "label": "X", "url": "https://x.com/pratikg/status/2132582191402263000" }
+      ]
+    }
+  ]
+}
